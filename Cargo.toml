@@ -34,7 +34,7 @@ auth-git2 = { version = "0.6", optional = true, features = ["log"] }
 clap = { version = "4.6", features = ["derive", "env"] }
 clap-verbosity-flag = { version = "3", features = ["tracing"] }
 # git2 0.21 no longer enables "https"/"ssh" by default
-git2 = { version = "0.21", optional = true, features = ["https", "ssh"] }
+git2 = { version = "0.22", optional = true, features = ["https", "ssh"] }
 human-number = { version = "0.1" }
 indexmap = { version = "2.12", features = ["serde"] }
 lcov = { version = "0.8", optional = true }
