@@ -60,9 +60,9 @@ dependencies = [
 
 [[package]]
 name = "auth-git2"
-version = "0.6.0"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aec364a6ee335b23a7e77703100f5103965810f91a9ef6319a004a7e7b8e2b66"
+checksum = "c38982a4434d0412a1721eb42899bde7368edc36739f26ba71b7eed9d0f1ac69"
 dependencies = [
  "dirs",
  "git2",
